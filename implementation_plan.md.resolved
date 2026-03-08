@@ -1,0 +1,38 @@
+# OWNER Digital Agency Website Plan
+
+This document outlines the implementation plan for creating a hyper-modern, cinematic digital agency website called OWNER.
+
+## Proposed Changes
+
+We will build the landing page using Next.js (App Router), Tailwind CSS, Framer Motion, and Three.js/GSAP.
+
+### Setup and Dependencies
+- Initialize Next.js project with App Router, TypeScript, and Tailwind CSS.
+- Install `framer-motion`, `gsap`, `three`, `@react-three/fiber`, `@react-three/drei`, `lucide-react`, `clsx`, `tailwind-merge`.
+
+### Global Styles & Theme
+- Create a dark theme based on the requested color palette: Deep space black (`#050816`), Electric purple (`#7c3aed`), Neon blue (`#22d3ee`), Cyber cyan (`#06b6d4`).
+- Setup custom typography (Space Grotesk for headings, Inter for body).
+- Add utility classes for glassmorphism, glowing borders, and animated gradients.
+
+### Components
+We will implement the following sections and structural components:
+- **Navbar:** Sticky glass navbar with blur and gradient button.
+- **Hero Section:** Fullscreen with 3D/particle background and floating UI cards.
+- **About Section:** Split layout with a 3D avatar/illustration and animated skill bars.
+- **Services Section:** Interactive glowing cards that tilt on hover.
+- **Portfolio Section:** Filterable interactive project cards.
+- **Pricing Section:** Modern pricing cards with highlighted professional plan.
+- **Testimonials:** Carousel slider for client reviews.
+- **Contact Section:** Form for inquiries.
+- **Floating Socials:** Right-side floating icons for WhatsApp, IG, LinkedIn.
+- **Footer:** Standard dark footer with links.
+
+## User Review Required
+
+Since we are generating a brand new project, I have detailed the main sections and visual themes. I will initialize the project using Next.js and then build out each section progressively.
+
+## Verification Plan
+
+- **Automated Tests:** Not applicable initially.
+- **Manual Verification:** Build the app locally using `npm run dev` and visually inspect the design, responsive layouts, hover effects, and animations across all sections.
